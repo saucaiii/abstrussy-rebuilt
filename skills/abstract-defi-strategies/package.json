@@ -1,0 +1,18 @@
+{
+  "name": "abstract-defi-strategies",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Executable DeFi strategies for Abstract Chain",
+  "scripts": {
+    "supply": "node kona-lend/supply.js",
+    "borrow": "node kona-lend/borrow.js",
+    "swap": "node kona-swap/swap.js"
+  },
+  "dependencies": {
+    "ethers": "^6.0.0",
+    "@abstract-foundation/agw-client": "latest"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
